@@ -5,7 +5,7 @@ Make sure that the variable `$GOPATH` is set (e.g. to `~/go`).
 ## Installation
 1. Get the sources and update all its dependencies (`-u`).
 
-`go get -u go install github.com/thannaske/hetzner-cloud-ansible-inventory`
+`go get -u go install github.com/thannaske/hcloud-ansible-inv`
 
 2. Build and install the resulting binary to `$GOPATH/bin/hcloud-ansible-inv`.
 
