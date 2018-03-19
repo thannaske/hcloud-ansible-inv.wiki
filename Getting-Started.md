@@ -12,7 +12,7 @@ Make sure that the variable `$GOPATH` is set (e.g. to `~/go`).
 ### Build it yourself
 1. Get the sources and update all its dependencies (`-u`).
 
-`go get -u go install github.com/thannaske/hcloud-ansible-inv`
+`go get -u github.com/thannaske/hcloud-ansible-inv`
 
 2. Build and install the resulting binary to `$GOPATH/bin/hcloud-ansible-inv`.
 
