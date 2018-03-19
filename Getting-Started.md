@@ -16,7 +16,7 @@ Make sure that the variable `$GOPATH` is set (e.g. to `~/go`).
 
 2. Build and install the resulting binary to `$GOPATH/bin/hcloud-ansible-inv`.
 
-`go install github.com/thannaske/hetzner-cloud-ansible-inventory/cmd/hcloud-ansible-inv`
+`go install github.com/thannaske/hcloud-ansible-inv/cmd/hcloud-ansible-inv`
 
 If you want to update your installation just follow these two steps again.
 
